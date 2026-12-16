@@ -54,29 +54,6 @@
 ![Databases](https://skillicons.dev/icons?i=mongodb,mysql,sqlite)
 
 
-
-
-
-## 🧪 Skill Verification (HackerRank)
-
-<p align="center">
-  <a href="https://www.hackerrank.com/saiyedanasahli" target="_blank">
-    <img src="https://img.shields.io/badge/HackerRank-Verified_Skills-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL-Basic-green?style=flat&logo=hackerrank"/>
-  <img src="https://img.shields.io/badge/CSS-Basic-blue?style=flat&logo=css3"/>
-  <img src="https://img.shields.io/badge/Python-Silver-yellow?style=flat"/>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=14&pause=900&color=00E7FF&center=true&vCenter=true&width=520&lines=Deploying_UI_Layer...;Optimizing_Animations_(GSAP)...;Syncing_Backend_APIs...;Build_Status:_STABLE" />
-</p>
-
-
-
 ## 📫 Contact Me
 
 <p align="center">
